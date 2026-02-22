@@ -15,3 +15,5 @@ This is a beginner OpenCV project that captures real-time video from the system 
    pip install opencv-python
 2. Run the script:
    opencvbasicwebcam.py
+
+## Thank You❤️   
